@@ -450,7 +450,7 @@ function AccountSettingsTab ({
       <SettingsSection>
         <h3 className='text-foreground font-bold mb-2'>{t('Cookie Preferences')}</h3>
         <p className='text-foreground/70 mb-4'>
-          {t('We use cookies to help understand whether you are logged in and to understand your preferences and where you are in Hylo.')}
+          {t('We use cookies to help understand whether you are logged in and to understand your preferences and where you are in Cocreators.')}
         </p>
         <div className='space-y-4'>
           <div className='flex items-center justify-between'>

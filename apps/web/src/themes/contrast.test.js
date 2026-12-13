@@ -51,6 +51,13 @@ describe('theme contrast (D75)', () => {
     expect(contrastRatio(colors['foreground-muted'], colors[surface])).toBeGreaterThanOrEqual(AA)
   })
 
+  it.each(['light', 'dark'])('keeps Cocreators action labels readable in %s mode', mode => {
+    const colors = themes.default[mode]
+    expect(contrastRatio(colors.foreground, colors.selected)).toBeGreaterThanOrEqual(AA)
+    expect(contrastRatio(colors['accent-foreground'], colors.accent)).toBeGreaterThanOrEqual(AA)
+    expect(contrastRatio(colors['secondary-foreground'], colors.secondary)).toBeGreaterThanOrEqual(AA)
+  })
+
   it.each(Object.keys(themes))('%s: body text stays at least 4.5:1 in both modes', name => {
     for (const mode of ['light', 'dark']) {
       const colors = themes[name][mode]

@@ -814,7 +814,7 @@ export default function AuthLayoutRouter (props) {
   useEffect(() => {
     if (!newVersionAvailable || newVersionToastShownRef.current) return
     newVersionToastShownRef.current = true
-    toast('A new version of Hylo is available', {
+    toast('A new version of Cocreators is available', {
       duration: Infinity,
       action: {
         label: 'Refresh',

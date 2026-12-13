@@ -733,9 +733,9 @@ export default function ViewContent (props) {
     return (
       <GroupCalendarSubscribe
         eventCalendarUrl={rsvpCalendarUrl}
-        buttonLabel={t('Subscribe to all the Hylo events you have RSVPed to')}
+        buttonLabel={t('Subscribe to all the Cocreators events you have RSVPed to')}
         shortLabel={t('Subscribe to your RSVPs')}
-        modalTitle={t('Subscribe to all the Hylo events you have RSVPed to')}
+        modalTitle={t('Subscribe to all the Cocreators events you have RSVPed to')}
         onEnsureCalendarUrl={handleEnsureRsvpCalendarUrl}
       />
     )

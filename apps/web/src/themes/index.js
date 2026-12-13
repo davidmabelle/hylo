@@ -132,7 +132,7 @@ const cocreatorsTheme = {
     primary: '155 15% 16%',
     'primary-foreground': '150 10% 92%',
     secondary: '162 50% 31%',
-    selected: '145 45% 45%',
+    selected: '145 45% 32%',
     muted: '155 15% 18%',
     'muted-foreground': '150 10% 62%',
     accent: '35 80% 55%',

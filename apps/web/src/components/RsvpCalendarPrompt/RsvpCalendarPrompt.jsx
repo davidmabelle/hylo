@@ -127,7 +127,7 @@ export default function RsvpCalendarPrompt () {
                     {t('Or keep all your RSVPs in sync')}
                   </p>
                   <p className='text-sm text-foreground/80'>
-                    {t('Subscribe once and every Hylo event you RSVP to will stay in sync with your calendar app.')}
+                    {t('Subscribe once and every Cocreators event you RSVP to will stay in sync with your calendar app.')}
                   </p>
                   <Button variant='outline' className='justify-center text-sm self-start' onClick={handleSubscribe} disabled={subscribing}>
                     {t('Subscribe')}
@@ -151,7 +151,7 @@ export default function RsvpCalendarPrompt () {
                     {t('Add your RSVPs to your calendar?')}
                   </DialogTitle>
                   <DialogDescription className='text-foreground/80'>
-                    {t('Subscribe once and every Hylo event you RSVP to will stay in sync with your calendar app.')}
+                    {t('Subscribe once and every Cocreators event you RSVP to will stay in sync with your calendar app.')}
                   </DialogDescription>
                 </DialogHeader>
                 <DialogFooter className='gap-2'>
@@ -172,7 +172,7 @@ export default function RsvpCalendarPrompt () {
       {calendarUrl && (
         <CalendarSubscribeModal
           calendarUrl={calendarUrl}
-          title={t('Subscribe to all the Hylo events you have RSVPed to')}
+          title={t('Subscribe to all the Cocreators events you have RSVPed to')}
           onClose={handleCloseUrlModal}
         />
       )}

@@ -23,7 +23,7 @@ export function globalChromeTourSteps (t, { sandboxMode = false } = {}) {
       element: '[data-tour="my-home"]',
       popover: {
         title: t('My Home'),
-        description: t('Your personal corner of Hylo: activity from all your groups, your posts, and your profile.'),
+        description: t('Your personal corner of Cocreators: activity from all your groups, your posts, and your profile.'),
         side: 'right'
       }
     },

@@ -53,7 +53,7 @@ async function newLoggedOutContext (browser, contextOptions = {}) {
 async function loginOnPage (page, email) {
   await page.goto('/login', { waitUntil: 'domcontentloaded', timeout: 60000 })
   await expect(page).toHaveURL(/\/login/, navTimeout)
-  await expect(page.getByRole('heading', { name: /sign in to hylo/i })).toBeVisible(uiTimeout)
+  await expect(page.getByRole('heading', { name: /sign in to cocreators/i })).toBeVisible(uiTimeout)
   await page.locator('#email').fill(email)
   await page.locator('#password').fill(E2E_LOGIN_PASSWORD)
   await page.getByRole('button', { name: /sign\s*in/i }).click()

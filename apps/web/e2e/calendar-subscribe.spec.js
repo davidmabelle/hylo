@@ -125,7 +125,7 @@ test('subscribe to RSVPs button sits in the /all/events header', async ({ page }
   const header = page.locator('header.ViewHeader')
   const button = header.getByTestId('calendar-subscribe-button')
   await expect(button).toBeVisible(uiTimeout)
-  await expect(button).toHaveAttribute('title', 'Subscribe to all the Hylo events you have RSVPed to')
+  await expect(button).toHaveAttribute('title', 'Subscribe to all the Cocreators events you have RSVPed to')
   expect(await header.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true)
   if (SCREENSHOT_DIR) await page.screenshot({ path: `${SCREENSHOT_DIR}/issue-1669-all-events-header-${test.info().project.name}.png` })
 })

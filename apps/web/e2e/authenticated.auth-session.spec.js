@@ -64,7 +64,7 @@ test.describe('authenticated: logout and session', () => {
     await clickGlobalNavLogout(page)
 
     await expect(page).toHaveURL(/\/login/, navTimeout)
-    await expect(page.getByRole('heading', { name: /sign in to hylo/i })).toBeVisible(uiTimeout)
+    await expect(page.getByRole('heading', { name: /sign in to cocreators/i })).toBeVisible(uiTimeout)
 
     await ensureBrowserSessionDestroyed(page)
     await page.goto('/')

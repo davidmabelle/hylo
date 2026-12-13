@@ -60,7 +60,7 @@ export default function CookiePreferencesPanel () {
         {/* Header and description */}
         <div className={cn('text-left')}>
           <h2 className={cn('text-sm font-bold mb-1')}>{t('Cookie Preferences')}</h2>
-          <p className={cn('text-sm text-muted-foreground')}>{t('We use essential cookies to help understand whether you are logged in and to understand your preferences and where you are in Hylo.')}</p>
+          <p className={cn('text-sm text-muted-foreground')}>{t('We use essential cookies to help understand whether you are logged in and to understand your preferences and where you are in Cocreators.')}</p>
         </div>
 
         {/* Switches */}

@@ -151,7 +151,7 @@ test.describe('OAuth', () => {
     await waitPastRootSessionLoading(page)
     await expect(page.getByRole('heading', { name: /Sign in to Cocreators/i })).toBeVisible(uiTimeout)
     await expect(
-      page.getByText(/Use your Hylo account to access/i)
+      page.getByText(/Use your Cocreators account to access/i)
     ).toBeVisible(uiTimeout)
   })
 
@@ -160,7 +160,7 @@ test.describe('OAuth', () => {
     await expect(page).toHaveURL(/\/oauth\/consent\/e2e-test-uid/, routeTimeout)
     await waitPastRootSessionLoading(page)
     await expect(
-      page.getByRole('heading', { name: /wants access to your Hylo account/i })
+      page.getByRole('heading', { name: /wants access to your Cocreators account/i })
     ).toBeVisible(uiTimeout)
   })
 })

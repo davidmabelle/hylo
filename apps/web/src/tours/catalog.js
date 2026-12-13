@@ -17,7 +17,7 @@ import { isAnchorVisible } from './useTour'
  */
 export function tourCatalog (t) {
   return [
-    { id: GLOBAL_CHROME_TOUR_ID, title: t('Getting around Hylo'), steps: globalChromeTourSteps(t) },
+    { id: GLOBAL_CHROME_TOUR_ID, title: t('Getting around Cocreators'), steps: globalChromeTourSteps(t) },
     { id: GROUP_CREATOR_TOUR_ID, title: t('Set up your group'), steps: groupCreatorTourSteps(t) },
     { id: GROUP_WELCOME_TOUR_ID, title: t('Explore a group'), steps: groupWelcomeTourSteps(t) },
     { id: MENU_EDIT_TOUR_ID, title: t('Edit the menu'), steps: menuEditTourSteps(t) },
