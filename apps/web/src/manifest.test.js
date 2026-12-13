@@ -6,9 +6,9 @@ const manifest = JSON.parse(fs.readFileSync(path.join(publicDir, 'manifest.json'
 const indexHtml = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8')
 
 describe('web manifest', () => {
-  it('names the app Hylo', () => {
-    expect(manifest.name).toBe('Hylo')
-    expect(manifest.short_name).toBe('Hylo')
+  it('names the app Cocreators', () => {
+    expect(manifest.name).toBe('Cocreators')
+    expect(manifest.short_name).toBe('Cocreators')
   })
 
   it('starts at the site root and covers the whole site', () => {

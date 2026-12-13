@@ -9,7 +9,7 @@ describe('PublicPageHeader', () => {
     render(<PublicPageHeader />)
 
     const returnToUrl = encodeURIComponent('/post/91?commentId=4')
-    expect(screen.getByRole('link', { name: 'Join Hylo' })).toHaveAttribute('href', `/signup?returnToUrl=${returnToUrl}`)
+    expect(screen.getByRole('link', { name: 'Join Cocreators' })).toHaveAttribute('href', `/signup?returnToUrl=${returnToUrl}`)
     expect(screen.getByRole('link', { name: 'Sign in' })).toHaveAttribute('href', `/login?returnToUrl=${returnToUrl}`)
   })
 
@@ -17,7 +17,7 @@ describe('PublicPageHeader', () => {
     useLocation.mockReturnValue({ pathname: '/', search: '' })
     render(<PublicPageHeader />)
 
-    expect(screen.getByRole('link', { name: 'Join Hylo' })).toHaveAttribute('href', '/signup')
+    expect(screen.getByRole('link', { name: 'Join Cocreators' })).toHaveAttribute('href', '/signup')
     expect(screen.getByRole('link', { name: 'Sign in' })).toHaveAttribute('href', '/login')
   })
 })

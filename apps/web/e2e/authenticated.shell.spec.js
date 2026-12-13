@@ -20,7 +20,7 @@ test.describe('Batch A: authenticated shell & redirects', () => {
       /\/(all(\/.*)?$|groups\/e2e-(public|private|paywall)-group(\/.*)?$)/,
       navTimeout
     )
-    await expect(page).toHaveTitle(/Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Cocreators/i, uiTimeout)
   })
 
   test('GET /notifications redirects to /my/notifications', async ({ page }) => {
@@ -33,7 +33,7 @@ test.describe('Batch A: authenticated shell & redirects', () => {
     await page.goto('/settings/edit-profile')
     await waitPastRootSessionLoading(page)
     await expect(page).toHaveURL(/\/settings\/edit-profile/, navTimeout)
-    await expect(page).toHaveTitle(/Edit Your Profile \| Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Edit Your Profile \| Cocreators/i, uiTimeout)
     await expect(page.getByLabel(/Name/i).first()).toBeVisible(uiTimeout)
   })
 

@@ -346,7 +346,7 @@ function AccountSettingsTab ({
         <Button
           onClick={handleExportProfile}
           disabled={state.exportStatus === 'exporting'}
-          className='bg-accent hover:bg-accent/80 text-white px-6 py-2 rounded-lg transition-all disabled:opacity-50 text-center'
+          className='bg-accent hover:bg-accent/80 text-accent-foreground px-6 py-2 rounded-lg transition-all disabled:opacity-50 text-center'
         >
           {state.exportStatus === 'exporting' ? t('Exporting...') : t('Export Profile Data')}
         </Button>
@@ -403,7 +403,7 @@ function AccountSettingsTab ({
                 {t('If you deactivate your account:')}
               </h4>
               <ul className='list-disc list-inside space-y-1 text-sm text-foreground/70'>
-                <li>{t('You won\'t be able to use Hylo unless you log back in')}</li>
+                <li>{t('You won\'t be able to use Cocreators unless you log back in')}</li>
                 <li>{t('You won\'t receive platform notifications')}</li>
                 <li>{t('Your profile won\'t show up in any member searches or group memberships')}</li>
                 <li>{t('Your comments and posts will REMAIN as they are')}</li>
@@ -436,7 +436,7 @@ function AccountSettingsTab ({
               <ul className='list-disc list-inside space-y-1 text-sm text-foreground/70'>
                 <li>{t('Your account and its details will be deleted')}</li>
                 <li>{t('The content of your posts and comments will be removed')}</li>
-                <li>{t('You won\'t be able to use Hylo unless you create a brand new account')}</li>
+                <li>{t('You won\'t be able to use Cocreators unless you create a brand new account')}</li>
               </ul>
             </div>
           </div>

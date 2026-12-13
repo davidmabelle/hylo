@@ -19,7 +19,7 @@ describe('WelcomeExplore', () => {
       { wrapper: providersWithUser({ id: '1', name: 'Tibet Sprout' }) }
     )
 
-    expect(screen.getByText('Welcome to Hylo!')).toBeInTheDocument()
+    expect(screen.getByText('Welcome to Cocreators!')).toBeInTheDocument()
     expect(screen.getByText(/We're glad you're here, Tibet./)).toBeInTheDocument()
   })
 

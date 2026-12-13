@@ -37,6 +37,6 @@ test.describe('Batch G: messages', () => {
     await waitPastRootSessionLoading(page)
     await expect(page).toHaveURL(/\/messages\/new/, navTimeout)
     await expect(page.locator('#center-column')).toBeVisible(uiTimeout)
-    await expect(page).toHaveTitle(/Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Cocreators/i, uiTimeout)
   })
 })

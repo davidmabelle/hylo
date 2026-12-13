@@ -59,7 +59,7 @@ export default function App () {
                     <Router history={history} basename={sandboxBasename}>
                       {sandboxBasename && (
                         <Helmet>
-                          <title>Hylo Demo</title>
+                          <title>Cocreators Demo</title>
                           <meta name='robots' content='noindex, nofollow' />
                         </Helmet>
                       )}

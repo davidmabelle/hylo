@@ -14,7 +14,7 @@ it('renders correctly', () => {
     <NonAuthLayoutRouter location={{ search: '' }} />
   )
 
-  expect(screen.getByText('Sign in to Hylo')).toBeInTheDocument()
+  expect(screen.getByText('Sign in to Cocreators')).toBeInTheDocument()
 })
 
 function ShowLocation () {
@@ -33,8 +33,8 @@ describe('with a return path in the address', () => {
   })
 
   it.each([
-    ['/signup?returnToUrl=%2Fgroups%2Fgarden%2Fofferings%2F7', '/signup', 'Welcome to Hylo'],
-    ['/login?returnToUrl=%2Fpost%2F9', '/login', 'Sign in to Hylo']
+    ['/signup?returnToUrl=%2Fgroups%2Fgarden%2Fofferings%2F7', '/signup', 'Welcome to Cocreators'],
+    ['/login?returnToUrl=%2Fpost%2F9', '/login', 'Sign in to Cocreators']
   ])('opens %s on its own page, without the return path in the address', async (path, page, heading) => {
     render(
       <>
@@ -60,5 +60,5 @@ it.each([
   )
 
   expect(await screen.findByText('JoinGroup route')).toBeInTheDocument()
-  expect(screen.queryByText('Sign in to Hylo')).not.toBeInTheDocument()
+  expect(screen.queryByText('Sign in to Cocreators')).not.toBeInTheDocument()
 })

@@ -38,7 +38,7 @@ export function buildMetaTagHtml ({ title, description = null, imageUrl, url, ty
   const tags = [
     `<title>${safeTitle}</title>`,
     `<meta property="og:type" content="${escapeHtmlAttr(type)}" />`,
-    '<meta property="og:site_name" content="Hylo" />',
+    '<meta property="og:site_name" content="Cocreators" />',
     `<meta property="og:title" content="${safeTitle}" />`,
     `<meta name="twitter:title" content="${safeTitle}" />`
   ]
@@ -87,7 +87,7 @@ export function injectPostMetaTagsIntoHtml (html, metaHtml) {
 export function presentPublicPostMeta (post) {
   if (!post) return null
   const description = TextHelpers.presentHTMLToText(post.details, { truncate: MAX_DESCRIPTION_LENGTH })
-  const title = post.title || description || 'Hylo'
+  const title = post.title || description || 'Cocreators'
   const attachments = post.attachments || []
   const firstImage = attachments
     .filter(a => a?.type === 'image' && a?.url)

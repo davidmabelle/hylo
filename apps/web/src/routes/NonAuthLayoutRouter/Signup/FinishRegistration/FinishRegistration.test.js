@@ -59,7 +59,7 @@ it('renders password error if it not confirmed', async () => {
   await user.type(screen.getByLabelText('name'), 'Smiley Person')
   await user.type(screen.getByLabelText('password'), '012345678')
   await user.type(screen.getByLabelText('passwordConfirmation'), '012345671')
-  await user.click(screen.getByText('Jump in to Hylo!'))
+  await user.click(screen.getByText('Jump in to Cocreators!'))
 
   expect(screen.getByText("Passwords don't match")).toBeVisible()
 })
@@ -90,7 +90,7 @@ it('does not submit if name is not present, even if password is valid', async ()
 
   await user.type(screen.getByLabelText('password'), '012345678')
   await user.type(screen.getByLabelText('passwordConfirmation'), '012345678')
-  await user.click(screen.getByText('Jump in to Hylo!'))
+  await user.click(screen.getByText('Jump in to Cocreators!'))
 
   expect(registerCalled).not.toHaveBeenCalled()
 })
@@ -122,7 +122,7 @@ it('registers user if a name and valid password provided', async () => {
   await user.type(screen.getByLabelText('name'), 'Smiley Person')
   await user.type(screen.getByLabelText('password'), '012345678')
   await user.type(screen.getByLabelText('passwordConfirmation'), '012345678')
-  await user.click(screen.getByText('Jump in to Hylo!'))
+  await user.click(screen.getByText('Jump in to Cocreators!'))
 
   expect(registerCalled).toHaveBeenCalledWith({
     name: 'Smiley Person',
@@ -151,7 +151,7 @@ it('keeps submit disabled for a whitespace-only name', async () => {
   await user.type(screen.getByLabelText('password'), '012345678')
   await user.type(screen.getByLabelText('passwordConfirmation'), '012345678{Enter}')
 
-  expect(screen.getByText('Jump in to Hylo!')).toBeDisabled()
+  expect(screen.getByText('Jump in to Cocreators!')).toBeDisabled()
   expect(registerCalled).not.toHaveBeenCalled()
 })
 
@@ -174,7 +174,7 @@ it('trims the name before registering', async () => {
   await user.type(screen.getByLabelText('name'), '  Smiley Person  ')
   await user.type(screen.getByLabelText('password'), '012345678')
   await user.type(screen.getByLabelText('passwordConfirmation'), '012345678')
-  await user.click(screen.getByText('Jump in to Hylo!'))
+  await user.click(screen.getByText('Jump in to Cocreators!'))
 
   await waitFor(() => {
     expect(registerCalled).toHaveBeenCalledWith({
@@ -202,7 +202,7 @@ it('shows the error returned by the server and does not track Registered', async
   await user.type(screen.getByLabelText('name'), 'Smiley Person')
   await user.type(screen.getByLabelText('password'), '         ')
   await user.type(screen.getByLabelText('passwordConfirmation'), '         ')
-  await user.click(screen.getByText('Jump in to Hylo!'))
+  await user.click(screen.getByText('Jump in to Cocreators!'))
 
   expect(await screen.findByText('Password must not consist solely of whitespace.')).toBeVisible()
   expect(trackAnalyticsEvent).not.toHaveBeenCalled()
@@ -239,7 +239,7 @@ it('tracks Registered once the server returns the registered user', async () => 
   await user.type(screen.getByLabelText('name'), 'Smiley Person')
   await user.type(screen.getByLabelText('password'), '012345678')
   await user.type(screen.getByLabelText('passwordConfirmation'), '012345678')
-  await user.click(screen.getByText('Jump in to Hylo!'))
+  await user.click(screen.getByText('Jump in to Cocreators!'))
 
   await waitFor(() => {
     expect(trackAnalyticsEvent).toHaveBeenCalledWith('Registered')

@@ -582,7 +582,7 @@ export default function GlobalNav (props) {
     id: GLOBAL_CHROME_TOUR_ID,
     steps: tourSteps,
     autoStart: true,
-    inviteMessage: t('New to Hylo? Let us show you around.')
+    inviteMessage: t('New to Cocreators? Let us show you around.')
   })
   // The Help menu lists every tour; ones whose anchors aren't on the current
   // surface are shown disabled. Availability is a DOM question, so it's

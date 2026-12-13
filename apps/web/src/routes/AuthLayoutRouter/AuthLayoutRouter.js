@@ -827,7 +827,7 @@ export default function AuthLayoutRouter (props) {
     return (
       <div data-testid='loading-screen' className={cn('flex flex-row items-stretch bg-midground h-full', { 'h-[100dvh]': compactLayout && !isSandboxMode() })}>
         <Helmet>
-          <title>{isSandboxMode() ? 'Hylo Demo' : 'Hylo'}</title>
+          <title>{isSandboxMode() ? 'Cocreators Demo' : 'Cocreators'}</title>
           <meta name='description' content='Prosocial Coordination for a Thriving Planet' />
           {isSandboxMode() && <meta name='robots' content='noindex, nofollow' />}
         </Helmet>
@@ -964,7 +964,7 @@ export default function AuthLayoutRouter (props) {
         </div>
       )}
       <Helmet>
-        <title>{currentGroup ? `${currentGroup.name} | ` : ''}{isSandboxMode() ? 'Hylo Demo' : 'Hylo'}</title>
+        <title>{currentGroup ? `${currentGroup.name} | ` : ''}{isSandboxMode() ? 'Cocreators Demo' : 'Cocreators'}</title>
         <meta name='description' content='Prosocial Coordination for a Thriving Planet' />
         {isSandboxMode() && <meta name='robots' content='noindex, nofollow' />}
         {currentUser && (

@@ -46,7 +46,7 @@ function PasswordReset ({ className }) {
   return (
     <>
       <Helmet>
-        <title>{t('Reset your Hylo password')}</title>
+        <title>{t('Reset your Cocreators password')}</title>
       </Helmet>
       <div className={className}>
         <div className='bg-midground rounded-md p-4 w-full max-w-[320px] mx-auto'>

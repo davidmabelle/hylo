@@ -39,14 +39,14 @@ test.describe('root and auth shell', () => {
     await page.goto('/')
     await waitPastRootSessionLoading(page)
     await expect(page).toHaveURL(/\/login$/, routeTimeout)
-    await expect(page).toHaveTitle(/Sign in to Hylo|Hylo/, uiTimeout)
+    await expect(page).toHaveTitle(/Sign in to Cocreators|Cocreators/, uiTimeout)
   })
 
   test('GET /login shows sign-in form', async ({ page }) => {
     await page.goto('/login')
     await expect(page).toHaveURL(/\/login$/, routeTimeout)
     await waitPastRootSessionLoading(page)
-    await expect(page.getByRole('heading', { name: /Sign in to Hylo/i })).toBeVisible(uiTimeout)
+    await expect(page.getByRole('heading', { name: /Sign in to Cocreators/i })).toBeVisible(uiTimeout)
     await expect(page.locator('#email')).toBeVisible(uiTimeout)
     await expect(page.locator('#password')).toBeVisible(uiTimeout)
   })
@@ -55,7 +55,7 @@ test.describe('root and auth shell', () => {
     await page.goto('/signup')
     await expect(page).toHaveURL(/\/signup\/?$/, routeTimeout)
     await waitPastRootSessionLoading(page)
-    await expect(page.getByRole('heading', { name: /Welcome to Hylo/i })).toBeVisible(uiTimeout)
+    await expect(page.getByRole('heading', { name: /Welcome to Cocreators/i })).toBeVisible(uiTimeout)
     await expect(page.locator('#email')).toBeVisible(uiTimeout)
   })
 
@@ -116,7 +116,7 @@ test.describe('public layout', () => {
   test('GET /public/map loads public shell', async ({ page }) => {
     await page.goto('/public/map', { waitUntil: 'domcontentloaded' })
     await waitPastRootSessionLoading(page)
-    await expect(page).toHaveTitle(/Public.*Hylo|Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Public.*Cocreators|Cocreators/i, uiTimeout)
     await expect(page.getByRole('link', { name: /Sign in/i }).first()).toBeVisible(uiTimeout)
   })
 
@@ -139,8 +139,8 @@ test.describe('public layout', () => {
   test('GET /public/groups loads public shell', async ({ page }) => {
     await page.goto('/public/groups', { waitUntil: 'domcontentloaded' })
     await waitPastRootSessionLoading(page)
-    await expect(page).toHaveTitle(/Public.*Hylo|Hylo/i, uiTimeout)
-    await expect(page.getByRole('link', { name: /Join Hylo/i }).first()).toBeVisible(uiTimeout)
+    await expect(page).toHaveTitle(/Public.*Cocreators|Cocreators/i, uiTimeout)
+    await expect(page.getByRole('link', { name: /Join Cocreators/i }).first()).toBeVisible(uiTimeout)
   })
 })
 
@@ -149,7 +149,7 @@ test.describe('OAuth', () => {
     await page.goto('/oauth/login/e2e-test-uid')
     await expect(page).toHaveURL(/\/oauth\/login\/e2e-test-uid/, routeTimeout)
     await waitPastRootSessionLoading(page)
-    await expect(page.getByRole('heading', { name: /Sign in to Hylo/i })).toBeVisible(uiTimeout)
+    await expect(page.getByRole('heading', { name: /Sign in to Cocreators/i })).toBeVisible(uiTimeout)
     await expect(
       page.getByText(/Use your Hylo account to access/i)
     ).toBeVisible(uiTimeout)
@@ -169,7 +169,7 @@ test.describe('public post and post URL redirects', () => {
   test('GET /post/:id settles (non-public post redirects to login with returnToUrl)', async ({ page }) => {
     await page.goto('/post/1', { waitUntil: 'domcontentloaded' })
     await expect(page).toHaveURL(/\/post\/1|\/login/, { timeout: 20000 })
-    await expect(page).toHaveTitle(/Hylo|Sign in/i, { timeout: 20000 })
+    await expect(page).toHaveTitle(/Cocreators|Sign in/i, { timeout: 20000 })
   })
 
   test('GET /all/post/:id redirects to /post/:id', async ({ page }) => {
@@ -230,7 +230,7 @@ test.describe('Batch P2: paywall discovery (unauthenticated)', () => {
     await expect(page).toHaveURL(/\/signup/, routeTimeout)
     expect(new URL(page.url()).pathname).not.toMatch(/^\/login/)
     // Paywall sends `/signup?returnToUrl=…` then NonAuthLayoutRouter copies return path into Redux and `replace`s to `/signup` (no query)
-    await expect(page.getByRole('heading', { name: /Welcome to Hylo/i })).toBeVisible(uiTimeout)
+    await expect(page.getByRole('heading', { name: /Welcome to Cocreators/i })).toBeVisible(uiTimeout)
   })
 })
 

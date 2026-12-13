@@ -74,7 +74,7 @@ describe('buildPostMetaTagHtml / injectPostMetaTagsIntoHtml', () => {
       url: 'https://hylo.com/post/42'
     })
     const html = injectPostMetaTagsIntoHtml(
-      '<html><head><title>Hylo</title></head><body></body></html>',
+      '<html><head><title>Cocreators</title></head><body></body></html>',
       metaHtml
     )
 
@@ -85,7 +85,7 @@ describe('buildPostMetaTagHtml / injectPostMetaTagsIntoHtml', () => {
     expect(html).toContain('https://cdn.example/first.jpg')
     expect(html).toContain('twitter:card')
     expect(html).toContain('summary_large_image')
-    expect(html).not.toMatch(/<title>Hylo<\/title>/)
+    expect(html).not.toMatch(/<title>Cocreators<\/title>/)
   })
 })
 
@@ -146,7 +146,7 @@ describe('fetchPublicPostMeta', () => {
 
 describe('withPublicPostMetaTags', () => {
   it('leaves HTML unchanged for non-post routes', async () => {
-    const html = '<html><head><title>Hylo</title></head></html>'
+    const html = '<html><head><title>Cocreators</title></head></html>'
     const result = await withPublicPostMetaTags(html, { url: '/groups/foo' })
     expect(result).toBe(html)
   })
@@ -165,7 +165,7 @@ describe('withPublicPostMetaTags', () => {
         }
       })
     })
-    const html = '<html><head><title>Hylo</title></head></html>'
+    const html = '<html><head><title>Cocreators</title></head></html>'
     const result = await withPublicPostMetaTags(
       html,
       { originalUrl: '/post/42', protocol: 'https', get: () => 'hylo.com' },

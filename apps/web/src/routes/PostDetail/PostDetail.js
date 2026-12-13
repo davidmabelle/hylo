@@ -594,11 +594,11 @@ const PostDetail = forwardRef(function PostDetail (props, forwardedRef) {
     >
       <Helmet>
         <title>
-          {`${post.title || TextHelpers.presentHTMLToText(post.details, { truncate: 20 })} | Hylo`}
+          {`${post.title || TextHelpers.presentHTMLToText(post.details, { truncate: 20 })} | Cocreators`}
         </title>
         <meta name='description' content={shareDescription} />
         {post.isPublic && <meta property='og:type' content='article' />}
-        {post.isPublic && <meta property='og:site_name' content='Hylo' />}
+        {post.isPublic && <meta property='og:site_name' content='Cocreators' />}
         {post.isPublic && <meta property='og:title' content={shareTitle} />}
         {post.isPublic && <meta property='og:description' content={shareDescription} />}
         {post.isPublic && shareImageUrl && <meta property='og:image' content={shareImageUrl} />}

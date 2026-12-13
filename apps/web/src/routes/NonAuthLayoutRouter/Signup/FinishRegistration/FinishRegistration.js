@@ -135,7 +135,7 @@ export default function FinishRegistration () {
             onClick={canSubmit ? () => handleSubmit() : null}
             disabled={!canSubmit}
           >
-            {t('Jump in to Hylo!')}
+            {t('Jump in to Cocreators!')}
           </Button>
         </div>
       </div>

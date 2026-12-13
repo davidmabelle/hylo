@@ -2,7 +2,7 @@
 import appMiddleware from './appMiddleware'
 import { groupMetaCache } from './groupMetaTags'
 
-const INDEX_HTML = '<html><head><title>Hylo</title></head><body><div id="root"></div></body></html>'
+const INDEX_HTML = '<html><head><title>Cocreators</title></head><body><div id="root"></div></body></html>'
 
 const request = originalUrl => ({
   originalUrl,
@@ -62,11 +62,11 @@ describe('appMiddleware', () => {
     expect(count(html, '<title>')).toBe(1)
   })
 
-  it('gives any other page the Hylo tags', async () => {
+  it('gives any other page the Cocreators tags', async () => {
     const html = await render('/login')
 
     expect(global.fetch).not.toHaveBeenCalled()
-    expect(html).toContain('<meta property="og:title" content="Hylo" />')
-    expect(html).toContain('<meta property="og:image" content="https://hylo.com/hylo-merkaba.png" />')
+    expect(html).toContain('<meta property="og:title" content="Cocreators" />')
+    expect(html).toContain('<meta property="og:image" content="https://hylo.com/cocreators-icon-192.png" />')
   })
 })

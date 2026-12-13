@@ -21,7 +21,7 @@ async function expectProfileShell (page, urlPattern) {
   await expect(page).toHaveURL(urlPattern, navTimeout)
   await expect(page.locator('#center-column')).toBeVisible(uiTimeout)
   await expect(page.getByRole('heading', { level: 1, name: /E2E User/i })).toBeVisible(uiTimeout)
-  await expect(page).toHaveTitle(/E2E User|Hylo/i, uiTimeout)
+  await expect(page).toHaveTitle(/E2E User|Cocreators/i, uiTimeout)
 }
 
 test.describe('Batch F: members & profiles', () => {
@@ -49,6 +49,6 @@ test.describe('Batch F: members & profiles', () => {
     )
     await expect(page.locator('#center-column')).toBeVisible(uiTimeout)
     await expect(page.locator('#members-page')).toBeVisible(uiTimeout)
-    await expect(page).toHaveTitle(/E2E Public Group|Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/E2E Public Group|Cocreators/i, uiTimeout)
   })
 })

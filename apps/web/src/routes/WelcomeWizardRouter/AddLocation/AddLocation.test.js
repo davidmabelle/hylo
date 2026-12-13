@@ -26,7 +26,7 @@ describe('AddLocation', () => {
     expect(screen.getByText('Add your location to see more relevant content, and find people and projects around you.')).toBeInTheDocument()
 
     // Check for the footer buttons
-    expect(screen.getByText('Next: Welcome to Hylo!')).toBeInTheDocument()
+    expect(screen.getByText('Next: Welcome to Cocreators!')).toBeInTheDocument()
   })
 
   it('tracks the step being viewed', () => {
@@ -41,7 +41,7 @@ describe('AddLocation', () => {
     ormSession.Me.create({ id: '1', name: 'Test User', settings: { signupInProgress: true } })
     render(<AddLocation />, { wrapper: AllTheProviders({ orm: ormSession.state }) })
 
-    await user.click(screen.getByText('Next: Welcome to Hylo!'))
+    await user.click(screen.getByText('Next: Welcome to Cocreators!'))
 
     expect(trackAnalyticsEvent).toHaveBeenCalledWith('Welcome Wizard Step Skipped', { step: 'add-location' })
   })

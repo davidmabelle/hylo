@@ -602,7 +602,7 @@ function MyTransactions () {
           <button
             onClick={handleLoadMore}
             disabled={loading}
-            className='px-6 py-2 bg-accent text-white rounded-md hover:opacity-90 transition-opacity disabled:opacity-50'
+            className='px-6 py-2 bg-accent text-accent-foreground rounded-md hover:opacity-90 transition-opacity disabled:opacity-50'
           >
             {loading ? t('Loading...') : t('Load More')}
           </button>

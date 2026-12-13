@@ -67,7 +67,7 @@ export default function NonAuthLayoutRouter (props) {
   return (
     <Div100vh className='w-full h-full'>
       <Helmet>
-        <title>Hylo</title>
+        <title>Cocreators</title>
         <meta name='description' content='Prosocial Coordination for a Thriving Planet' />
       </Helmet>
       <div className='relative flex h-full w-full flex-col'>
@@ -77,7 +77,7 @@ export default function NonAuthLayoutRouter (props) {
         <div className='relative z-20 flex w-full shrink-0 items-center justify-between px-4 py-2'>
           <a href='/' className='flex'>
             {/* my-0: a global stylesheet gives imgs vertical margins, which inflated this row over the form */}
-            <img className='h-10 my-0' src={logoSrc} alt={t('Hylo logo')} />
+            <img className='h-10 my-0' src={logoSrc} alt={t('Cocreators logo')} />
           </a>
           <LocaleDropdown renderToggleChildren={<span className='text-foreground'>{t('Locale')}: {locale} {localeDisplay}</span>} />
         </div>
@@ -171,7 +171,7 @@ export default function NonAuthLayoutRouter (props) {
                   element={
                     <div className='bg-midground rounded-md w-full max-w-[320px] mx-auto p-4 mt-4 text-sm'>
                       <Link className='flex items-center justify-between gap-2 text-foreground' tabIndex={-1} to='/signup'>
-                        {t('Not a member of Hylo?')} <Button variant='outline'>{t('Sign Up')}</Button>
+                        {t('Not a member of Cocreators?')} <Button variant='outline'>{t('Sign Up')}</Button>
                       </Link>
                     </div>
                   }

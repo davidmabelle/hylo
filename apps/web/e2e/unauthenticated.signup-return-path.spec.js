@@ -57,7 +57,7 @@ async function signUpFromSignupPage (page, email) {
   await page.locator('#name').fill('E2E Return Path')
   await page.locator('#password').fill('e2e-return-path-pw')
   await page.locator('#passwordConfirmation').fill('e2e-return-path-pw')
-  await page.getByRole('button', { name: 'Jump in to Hylo!' }).click()
+  await page.getByRole('button', { name: 'Jump in to Cocreators!' }).click()
 }
 
 async function finishWelcomeWizard (page) {
@@ -104,11 +104,11 @@ test.describe('Sign up with a return path', () => {
     await expect(page.getByText("You won't get notifications for new comments on this post")).toBeVisible(uiTimeout)
   })
 
-  test('Join Hylo on a public post page comes back to the post', async ({ page }, testInfo) => {
+  test('Join Cocreators on a public post page comes back to the post', async ({ page }, testInfo) => {
     const postId = sql("select id from posts where name = 'E2E Public Post' order by id limit 1")
     await page.goto(`/post/${postId}`)
     await waitPastRootSessionLoading(page)
-    await page.getByRole('link', { name: 'Join Hylo' }).click()
+    await page.getByRole('link', { name: 'Join Cocreators' }).click()
     await expect(page).toHaveURL(/\/signup/, uiTimeout)
     await signUpFromSignupPage(page, newEmail(testInfo, 'publicpost'))
     await finishWelcomeWizard(page)
@@ -173,7 +173,7 @@ test.describe('Sign up with a return path', () => {
       await tab.locator('#name').fill('E2E Return Path')
       await tab.locator('#password').fill('e2e-return-path-pw')
       await tab.locator('#passwordConfirmation').fill('e2e-return-path-pw')
-      await tab.getByRole('button', { name: 'Jump in to Hylo!' }).click()
+      await tab.getByRole('button', { name: 'Jump in to Cocreators!' }).click()
       await finishWelcomeWizard(tab)
       await expect(tab).toHaveURL(new RegExp(`${returnTo}$`), uiTimeout)
     } finally {

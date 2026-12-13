@@ -24,7 +24,7 @@ describe('UserGroupsTab', () => {
     render(<UserGroupsTab />, { wrapper: providersWithGroups() })
 
     await waitFor(() => {
-      expect(screen.getByText('Hylo Groups')).toBeInTheDocument()
+      expect(screen.getByText('Cocreators Groups')).toBeInTheDocument()
       expect(screen.getByText('Group 1')).toBeInTheDocument()
       expect(screen.getByText('Group 2')).toBeInTheDocument()
     })

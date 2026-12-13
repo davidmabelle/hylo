@@ -156,8 +156,8 @@ export const HIDDEN_JOIN_ACCESS_CODE = JOIN_LINK_FIXTURES.find((f) => f.slug ===
 export const INVITE_TOKEN_GROUP_SLUG = INVITE_LINK_FIXTURES.find((f) => f.slug === 'e2e-invite-token-group').slug
 export const INVITE_TOKEN = INVITE_LINK_FIXTURES.find((f) => f.slug === 'e2e-invite-token-group').token
 
-/** `GroupDetail` sets `<title>{name} | Hylo</title>` — stable for E2E. */
-export const seededGroupTitlePattern = (groupName) => new RegExp(`${groupName} \\| Hylo`, 'i')
+/** `GroupDetail` sets `<title>{name} | Cocreators</title>` — stable for E2E. */
+export const seededGroupTitlePattern = (groupName) => new RegExp(`${groupName} \\| Cocreators`, 'i')
 
 /**
  * `GroupDetail` always renders a Privacy settings block once the group has loaded (member or guest).

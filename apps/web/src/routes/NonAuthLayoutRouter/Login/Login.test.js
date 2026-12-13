@@ -7,5 +7,5 @@ it('renders correctly', () => {
     <Login location={{ search: '' }} />
   )
 
-  expect(screen.getByText('Sign in to Hylo')).toBeInTheDocument()
+  expect(screen.getByText('Sign in to Cocreators')).toBeInTheDocument()
 })

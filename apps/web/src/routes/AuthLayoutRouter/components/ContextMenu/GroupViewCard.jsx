@@ -579,7 +579,7 @@ function GroupViewCard ({
             : null}
           badge={chatBadgeCount != null
             ? (
-              <span className='min-w-5 h-5 px-1 rounded-full bg-accent text-white text-xs font-bold flex items-center justify-center border-2 border-background'>
+              <span className='min-w-5 h-5 px-1 rounded-full bg-accent text-accent-foreground text-xs font-bold flex items-center justify-center border-2 border-background'>
                 {chatBadgeCount}
               </span>
               )
@@ -682,7 +682,7 @@ export function SpaceViewCard ({
             : null}
           badge={chatBadgeCount != null
             ? (
-              <span className='min-w-5 h-5 px-1 rounded-full bg-accent text-white text-xs font-bold flex items-center justify-center border-2 border-background'>
+              <span className='min-w-5 h-5 px-1 rounded-full bg-accent text-accent-foreground text-xs font-bold flex items-center justify-center border-2 border-background'>
                 {chatBadgeCount}
               </span>
               )

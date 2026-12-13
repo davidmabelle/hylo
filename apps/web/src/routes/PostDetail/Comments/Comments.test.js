@@ -15,7 +15,7 @@ describe('Comments', () => {
     expect(screen.getByTestId('comments-login-prompt')).toBeInTheDocument()
     expect(screen.getByText('3 people commented')).toBeInTheDocument()
     expect(screen.getByText('Log in to see comments')).toBeInTheDocument()
-    expect(screen.queryByText('Join Hylo to respond')).not.toBeInTheDocument()
+    expect(screen.queryByText('Join Cocreators to respond')).not.toBeInTheDocument()
   })
 
   it('shows empty-state copy when there are no commenters and user is logged out', () => {

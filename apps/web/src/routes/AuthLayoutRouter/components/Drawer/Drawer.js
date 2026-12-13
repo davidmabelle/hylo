@@ -94,7 +94,7 @@ export default function Drawer (props) {
       <div className={cn(s.drawerHeader, { [s.currentGroup]: group !== null })} style={bgImageStyle(bannerUrl)}>
         <div className={s.drawerBanner}>
           <div className={s.hyloLogoBar}>
-            <img src='/hylo.svg' width='50px' height='36px' />
+            <img src='/hylo.svg' alt='Cocreators' width='50px' height='36px' />
             <Icon name='Ex' className={s.closeDrawer} onClick={toggleDrawer} />
           </div>
           <Logo group={group} />

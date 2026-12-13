@@ -17,7 +17,7 @@ const uiTimeout = { timeout: 60000 }
 async function expectPublicContextShell (page, urlPattern) {
   await expect(page).toHaveURL(urlPattern, navTimeout)
   await expect(page.locator('#center-column')).toBeVisible(uiTimeout)
-  await expect(page).toHaveTitle(/Hylo/i, uiTimeout)
+  await expect(page).toHaveTitle(/Cocreators/i, uiTimeout)
 }
 
 test.describe('Batch C: global context /public (authenticated)', () => {

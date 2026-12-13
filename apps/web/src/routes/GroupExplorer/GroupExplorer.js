@@ -28,8 +28,8 @@ export default function GroupExplorer ({
   return (
     <div className='w-full max-w-screen-md mx-auto pt-8 pb-8 flex-1'>
       <Helmet>
-        <title>{t('Group Explorer')} | Hylo</title>
-        <meta name='description' content='Find the others on Hylo' />
+        <title>{t('Group Explorer')} | Cocreators</title>
+        <meta name='description' content='Find the others on Cocreators' />
       </Helmet>
       <FeaturedGroups groupIds={FEATURED_GROUP_IDS} />
       <GroupSearch viewFilter={ALL_VIEW} />

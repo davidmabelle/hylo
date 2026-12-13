@@ -235,7 +235,7 @@ function SpaceMenuItemWithMore ({
         {(spaceChatBadgeCount || spaceUnread || typeof spaceMemberCount === 'number' || !isSpaceMember) && (
           <span className='relative z-10 shrink-0 inline-flex items-center gap-1.5 ml-auto mr-1 pointer-events-none'>
             {spaceChatBadgeCount > 0 && (
-              <span className='min-w-5 h-5 px-1 rounded-full bg-accent text-white text-xs font-bold flex items-center justify-center'>
+              <span className='min-w-5 h-5 px-1 rounded-full bg-accent text-accent-foreground text-xs font-bold flex items-center justify-center'>
                 {spaceChatBadgeCount}
               </span>
             )}

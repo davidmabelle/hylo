@@ -294,7 +294,7 @@ function Members (props) {
   return (
     <div className='h-auto w-full mx-auto max-w-[940px] pb-28' id='members-page'>
       <Helmet>
-        <title>{pageTitle} | {group ? `${group.name} | ` : ''}Hylo</title>
+        <title>{pageTitle} | {group ? `${group.name} | ` : ''}Cocreators</title>
       </Helmet>
       <div className={classes.content}>
         <div className='flex flex-col gap-2 py-4'>

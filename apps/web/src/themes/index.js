@@ -90,6 +90,62 @@ export const baseTheme = {
   }
 }
 
+const cocreatorsTheme = {
+  light: {
+    ...baseTheme.light,
+    darkening: '150 30% 2%',
+    background: '150 15% 92%',
+    'context-menu-background': '150 15% 88%',
+    midground: '150 10% 97%',
+    foreground: '155 25% 8%',
+    'foreground-muted': '150 10% 37%',
+    card: '150 20% 99%',
+    'card-foreground': '155 20% 12%',
+    popover: '150 20% 99%',
+    'popover-foreground': '155 15% 10%',
+    primary: '150 25% 94%',
+    'primary-foreground': '155 30% 8%',
+    secondary: '162 60% 31%',
+    selected: '145 50% 55%',
+    muted: '150 10% 92%',
+    'muted-foreground': '150 10% 37%',
+    accent: '35 80% 55%',
+    'accent-foreground': '0 0% 11%',
+    focus: '162 60% 31%',
+    border: '150 10% 85%',
+    input: '150 10% 100%',
+    ring: '155 25% 8%',
+    'theme-background': '155 30% 4%',
+    'theme-highlight': '162 60% 18%'
+  },
+  dark: {
+    ...baseTheme.dark,
+    darkening: '155 30% 1%',
+    background: '155 20% 12%',
+    'context-menu-background': '155 20% 14%',
+    midground: '155 18% 16%',
+    foreground: '150 15% 92%',
+    'foreground-muted': '150 10% 62%',
+    card: '155 18% 18%',
+    'card-foreground': '150 10% 92%',
+    popover: '155 20% 10%',
+    primary: '155 15% 16%',
+    'primary-foreground': '150 10% 92%',
+    secondary: '162 50% 31%',
+    selected: '145 45% 45%',
+    muted: '155 15% 18%',
+    'muted-foreground': '150 10% 62%',
+    accent: '35 80% 55%',
+    'accent-foreground': '0 0% 11%',
+    focus: '162 55% 52%',
+    border: '155 15% 23%',
+    input: '155 15% 10%',
+    ring: '150 10% 80%',
+    'theme-background': '155 25% 5%',
+    'theme-highlight': '162 55% 20%'
+  }
+}
+
 export const forestTheme = {
   light: {
     ...baseTheme.light,
@@ -435,7 +491,7 @@ export const stoneTheme = {
 }
 
 export const themes = {
-  default: baseTheme,
+  default: cocreatorsTheme,
   stone: stoneTheme,
   forest: forestTheme,
   ocean: oceanTheme,

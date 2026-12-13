@@ -19,7 +19,7 @@ const E2E_SEEDED_USER_ID = '1'
 async function expectAllContextShell (page, urlPattern) {
   await expect(page).toHaveURL(urlPattern, navTimeout)
   await expect(page.locator('#center-column')).toBeVisible(uiTimeout)
-  await expect(page).toHaveTitle(/Hylo/i, uiTimeout)
+  await expect(page).toHaveTitle(/Cocreators/i, uiTimeout)
 }
 
 test.describe('Batch B: global context /all', () => {
@@ -73,6 +73,6 @@ test.describe('Batch B: global context /all', () => {
       navTimeout
     )
     await expect(page.locator('#center-column')).toBeVisible(uiTimeout)
-    await expect(page).toHaveTitle(/E2E User|Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/E2E User|Cocreators/i, uiTimeout)
   })
 })

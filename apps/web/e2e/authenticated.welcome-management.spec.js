@@ -30,6 +30,6 @@ test.describe('Batch K: welcome wizard routes', () => {
     await page.goto('/welcome/explore')
     await waitPastRootSessionLoading(page)
     await expect(page).toHaveURL(/\/welcome\/explore/, navTimeout)
-    await expect(page.getByRole('heading', { name: /Welcome to Hylo/i })).toBeVisible(uiTimeout)
+    await expect(page.getByRole('heading', { name: /Welcome to Cocreators/i })).toBeVisible(uiTimeout)
   })
 })

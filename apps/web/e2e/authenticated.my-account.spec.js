@@ -14,7 +14,7 @@ const uiTimeout = { timeout: 60000 }
 async function expectAuthedShell (page, urlPattern) {
   await expect(page).toHaveURL(urlPattern, navTimeout)
   await expect(page.locator('#center-column')).toBeVisible(uiTimeout)
-  await expect(page).toHaveTitle(/Hylo/i, uiTimeout)
+  await expect(page).toHaveTitle(/Cocreators/i, uiTimeout)
 }
 
 test.describe('Batch H: My streams & redirect', () => {
@@ -28,35 +28,35 @@ test.describe('Batch H: My streams & redirect', () => {
     await page.goto('/my/posts')
     await waitPastRootSessionLoading(page)
     await expectAuthedShell(page, /\/my\/posts/)
-    await expect(page).toHaveTitle(/Posts \| my \| Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Posts \| my \| Cocreators/i, uiTimeout)
   })
 
   test('GET /my/interactions loads Interactions', async ({ page }) => {
     await page.goto('/my/interactions')
     await waitPastRootSessionLoading(page)
     await expectAuthedShell(page, /\/my\/interactions/)
-    await expect(page).toHaveTitle(/Interactions \| my \| Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Interactions \| my \| Cocreators/i, uiTimeout)
   })
 
   test('GET /my/announcements loads Announcements', async ({ page }) => {
     await page.goto('/my/announcements')
     await waitPastRootSessionLoading(page)
     await expectAuthedShell(page, /\/my\/announcements/)
-    await expect(page).toHaveTitle(/Announcements \| my \| Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Announcements \| my \| Cocreators/i, uiTimeout)
   })
 
   test('GET /my/mentions loads Mentions', async ({ page }) => {
     await page.goto('/my/mentions')
     await waitPastRootSessionLoading(page)
     await expectAuthedShell(page, /\/my\/mentions/)
-    await expect(page).toHaveTitle(/Mentions \| my \| Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Mentions \| my \| Cocreators/i, uiTimeout)
   })
 
   test('GET /my/saved-posts loads Saved Posts', async ({ page }) => {
     await page.goto('/my/saved-posts')
     await waitPastRootSessionLoading(page)
     await expectAuthedShell(page, /\/my\/saved-posts/)
-    await expect(page).toHaveTitle(/Saved Posts \| my \| Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Saved Posts \| my \| Cocreators/i, uiTimeout)
   })
 
   test('GET /my/tracks loads My Tracks shell', async ({ page }) => {
@@ -91,7 +91,7 @@ test.describe('Batch H: User settings under /my/*', () => {
     await waitPastRootSessionLoading(page)
     await expect(page).toHaveURL(/\/my\/notifications/, navTimeout)
     await expect(page.locator('#center-column')).toBeVisible(uiTimeout)
-    await expect(page).toHaveTitle(/Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Cocreators/i, uiTimeout)
   })
 })
 

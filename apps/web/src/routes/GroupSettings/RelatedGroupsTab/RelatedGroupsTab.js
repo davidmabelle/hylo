@@ -355,7 +355,7 @@ function RelatedGroupsTab () {
                             </button>
                             <button
                               type='submit'
-                              className='px-4 py-1 text-sm bg-accent text-white rounded-md hover:bg-accent/90 transition-colors'
+                              className='px-4 py-1 text-sm bg-accent text-accent-foreground rounded-md hover:bg-accent/90 transition-colors'
                             >
                               {membership.hasAdministrationAbility ? t('Add Peer Group') : t('Send Invite')}
                             </button>

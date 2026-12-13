@@ -203,7 +203,7 @@ function ContentAccessTab ({ group, offerings = [] }) {
                   setShowGrantForm(true)
                 }
               }}
-              className='flex items-center gap-2 px-3 py-1.5 rounded-md bg-accent text-white text-sm hover:opacity-90 transition-opacity'
+              className='flex items-center gap-2 px-3 py-1.5 rounded-md bg-accent text-accent-foreground text-sm hover:opacity-90 transition-opacity'
             >
               {showGrantForm
                 ? (
@@ -393,7 +393,7 @@ function ContentAccessTab ({ group, offerings = [] }) {
                   <button
                     onClick={handleLoadMore}
                     disabled={loading}
-                    className='px-6 py-2 bg-accent text-white rounded-md hover:opacity-90 transition-opacity disabled:opacity-50'
+                    className='px-6 py-2 bg-accent text-accent-foreground rounded-md hover:opacity-90 transition-opacity disabled:opacity-50'
                   >
                     {loading ? t('Loading...') : t('Load More')}
                   </button>
@@ -823,7 +823,7 @@ function GrantAccessForm ({ group, offerings, spaces, initialSpaceId, onSuccess,
             }}
             className={`px-4 py-2 rounded-md border transition-colors ${
               accessType === 'offering'
-                ? 'bg-accent text-white border-accent'
+                ? 'bg-accent text-accent-foreground border-accent'
                 : 'border-foreground/20 text-foreground hover:border-foreground/40'
             }`}
           >
@@ -838,7 +838,7 @@ function GrantAccessForm ({ group, offerings, spaces, initialSpaceId, onSuccess,
             }}
             className={`px-4 py-2 rounded-md border transition-colors ${
               accessType === 'group'
-                ? 'bg-accent text-white border-accent'
+                ? 'bg-accent text-accent-foreground border-accent'
                 : 'border-foreground/20 text-foreground hover:border-foreground/40'
             }`}
           >
@@ -852,7 +852,7 @@ function GrantAccessForm ({ group, offerings, spaces, initialSpaceId, onSuccess,
             }}
             className={`px-4 py-2 rounded-md border transition-colors ${
               accessType === 'space'
-                ? 'bg-accent text-white border-accent'
+                ? 'bg-accent text-accent-foreground border-accent'
                 : 'border-foreground/20 text-foreground hover:border-foreground/40'
             }`}
           >
@@ -938,7 +938,7 @@ function GrantAccessForm ({ group, offerings, spaces, initialSpaceId, onSuccess,
         <button
           onClick={handleSubmit}
           disabled={!isFormValid() || submitting}
-          className='px-4 py-2 rounded-md bg-accent text-white hover:opacity-90 transition-opacity disabled:opacity-50'
+          className='px-4 py-2 rounded-md bg-accent text-accent-foreground hover:opacity-90 transition-opacity disabled:opacity-50'
         >
           {submitting
             ? t('Granting...')

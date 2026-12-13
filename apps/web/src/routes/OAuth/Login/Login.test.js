@@ -10,7 +10,7 @@ it('renders correctly', () => {
     <Login location={{ search: '' }} match={{ params: { uid: 'uid' } }} />
   )
 
-  expect(screen.getByText('Sign in to Hylo')).toBeInTheDocument()
+  expect(screen.getByText('Sign in to Cocreators')).toBeInTheDocument()
 })
 
 it('shows an incorrect email or password error instead of crashing', async () => {

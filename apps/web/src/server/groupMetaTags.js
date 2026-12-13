@@ -10,7 +10,7 @@ import {
 
 const MAX_DESCRIPTION_LENGTH = 144
 const PUBLIC_VISIBILITY = 2
-const DEFAULT_IMAGE_PATH = '/hylo-merkaba.png'
+const DEFAULT_IMAGE_PATH = '/cocreators-icon-192.png'
 const FETCH_TIMEOUT_MS = 2000
 const GROUP_PATH = /^\/groups\/([^/]+)(?:\/(.*))?$/
 const JOIN_PATH = /^join\/([^/]+)/
@@ -167,10 +167,10 @@ export function withDefaultMetaTags (html, req) {
   if (!html || /property="og:title"/.test(html)) return html
   const imageUrl = escapeHtmlAttr(`${requestOrigin(req)}${DEFAULT_IMAGE_PATH}`)
   const tags = [
-    '<title>Hylo</title>',
+    '<title>Cocreators</title>',
     '<meta property="og:type" content="website" />',
-    '<meta property="og:site_name" content="Hylo" />',
-    '<meta property="og:title" content="Hylo" />',
+    '<meta property="og:site_name" content="Cocreators" />',
+    '<meta property="og:title" content="Cocreators" />',
     `<meta property="og:image" content="${imageUrl}" />`,
     '<meta name="twitter:card" content="summary" />'
   ]

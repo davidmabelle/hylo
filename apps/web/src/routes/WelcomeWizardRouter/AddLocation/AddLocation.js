@@ -94,7 +94,7 @@ function AddLocation () {
           </div>
         </div>
         <div className='mt-auto'>
-          <WelcomeWizardModalFooter submit={submit} previous={previous} continueText={t('Next: Welcome to Hylo!')} />
+          <WelcomeWizardModalFooter submit={submit} previous={previous} continueText={t('Next: Welcome to Cocreators!')} />
         </div>
       </div>
     </div>

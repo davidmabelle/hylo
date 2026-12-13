@@ -204,7 +204,7 @@ const MessagesMobile = ({
       }}
     >
       <Helmet>
-        <title>Messages | Hylo</title>
+        <title>Messages | Cocreators</title>
       </Helmet>
       {messageThreadId && (
         <>

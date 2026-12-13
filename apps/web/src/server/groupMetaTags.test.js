@@ -8,7 +8,7 @@ import {
   groupMetaCache
 } from './groupMetaTags'
 
-const HTML = '<html><head><title>Hylo</title></head><body></body></html>'
+const HTML = '<html><head><title>Cocreators</title></head><body></body></html>'
 const API = 'http://api.test'
 
 const request = (originalUrl, query = {}) => ({
@@ -134,7 +134,7 @@ describe('withGroupMetaTags', () => {
     expect(result).toContain('<meta property="og:image" content="https://cdn.example/banner.jpg" />')
     expect(result).toContain('<meta property="og:url" content="https://hylo.com/groups/garden-club/about" />')
     expect(result).toContain('<meta name="twitter:card" content="summary_large_image" />')
-    expect(result).not.toMatch(/<title>Hylo<\/title>/)
+    expect(result).not.toMatch(/<title>Cocreators<\/title>/)
   })
 
   it('leaves the page alone for a group that is not public and no code', async () => {
@@ -163,11 +163,11 @@ describe('withGroupMetaTags', () => {
     expect(result).not.toContain('tok')
   })
 
-  it('falls back to the Hylo logo when the group has no image of its own', async () => {
+  it('falls back to the Cocreators icon when the group has no image of its own', async () => {
     const fetchImpl = jest.fn().mockResolvedValue(graphqlResponse({ group: { ...publicGroup, bannerUrl: null, avatarUrl: null } }))
     const result = await withGroupMetaTags(HTML, request('/groups/garden-club'), { fetchImpl, apiHost: API })
 
-    expect(result).toContain('<meta property="og:image" content="https://hylo.com/hylo-merkaba.png" />')
+    expect(result).toContain('<meta property="og:image" content="https://hylo.com/cocreators-icon-192.png" />')
     expect(result).toContain('<meta name="twitter:card" content="summary" />')
   })
 
@@ -203,11 +203,11 @@ describe('withGroupMetaTags', () => {
 })
 
 describe('withDefaultMetaTags', () => {
-  it('adds Hylo tags to a page without any', () => {
+  it('adds Cocreators tags to a page without any', () => {
     const result = withDefaultMetaTags(HTML, request('/my/posts'))
-    expect(result).toContain('<meta property="og:site_name" content="Hylo" />')
-    expect(result).toContain('<meta property="og:title" content="Hylo" />')
-    expect(result).toContain('<meta property="og:image" content="https://hylo.com/hylo-merkaba.png" />')
+    expect(result).toContain('<meta property="og:site_name" content="Cocreators" />')
+    expect(result).toContain('<meta property="og:title" content="Cocreators" />')
+    expect(result).toContain('<meta property="og:image" content="https://hylo.com/cocreators-icon-192.png" />')
     expect(result.match(/<title>/g).length).toBe(1)
   })
 

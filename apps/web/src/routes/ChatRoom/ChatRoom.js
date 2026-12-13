@@ -900,7 +900,7 @@ export default function ChatRoom (props) {
   return (
     <div className={cn('ChatRoom flex-1 min-h-0 flex flex-col overflow-hidden items-center justify-center', { [styles.withoutNav]: withoutNav })} ref={setContainer}>
       <Helmet>
-        <title>{t('Chat')} | {group?.name ? `${group.name} | ` : ''}Hylo</title>
+        <title>{t('Chat')} | {group?.name ? `${group.name} | ` : ''}Cocreators</title>
       </Helmet>
 
       <div
@@ -1121,7 +1121,7 @@ const StickyFooter = ({ context }) => {
             <ChevronDown className='w-8 h-8' />
             {context.newPostCount && context.newPostCount > 0
               ? (
-                <div className='absolute -top-4 min-w-6 min-h-6 text-white bg-accent rounded-full p-1 text-xs text-center'>{context.newPostCount}</div>
+                <div className='absolute -top-4 min-w-6 min-h-6 text-accent-foreground bg-accent rounded-full p-1 text-xs text-center'>{context.newPostCount}</div>
                 )
               : null}
           </button>

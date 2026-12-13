@@ -16,7 +16,7 @@ import { fetchSiteBanners, dismissSiteBanner } from 'store/actions/siteBanners'
 
 const TYPE_STYLES = {
   info: 'bg-card border-foreground/10',
-  warning: 'bg-accent border-accent-foreground/10',
+  warning: 'bg-accent text-accent-foreground border-accent-foreground/10',
   alert: 'bg-destructive text-destructive-foreground border-destructive-foreground/10',
   // A request for support rather than a notice: the neutral card, set apart
   // by a highlighted border and a heart beside the title
@@ -107,9 +107,8 @@ export function SiteBannerDeck ({ banners, onDismiss, onAction, preview = false 
         )}
         {visible.map((banner, index) => {
           const isTop = index === 0
-          // The colored variants (warning orange, alert red) need the light
-          // logo in both schemes; the neutral card follows the theme
-          const logoSrc = banner.type === 'warning' || banner.type === 'alert' || effectiveColorScheme === 'dark'
+          // The warning uses a light amber surface. The alert and dark cards use the light wordmark.
+          const logoSrc = banner.type === 'alert' || (banner.type !== 'warning' && effectiveColorScheme === 'dark')
             ? '/hylo-logo-light-horizontal.svg'
             : '/hylo-logo-dark-horizontal.svg'
           const createdOn = banner.createdAt
@@ -164,7 +163,7 @@ export function SiteBannerDeck ({ banners, onDismiss, onAction, preview = false 
               <div className='flex items-center justify-between p-4 sm:p-5 pb-3 shrink-0'>
                 {/* my-0: a global stylesheet gives imgs vertical margins, which
                     inflated this row and pushed the header off the top edge */}
-                <img className='h-5 sm:h-6 my-0' src={logoSrc} alt={t('Hylo logo')} />
+                <img className='h-5 sm:h-6 my-0' src={logoSrc} alt={t('Cocreators logo')} />
                 <div className='flex items-center gap-1 shrink-0'>
                   {isTop && banners.length > 1 && (
                     <span className='text-xs opacity-60 px-1'>{t('+{{count}} more', { count: banners.length - 1 })}</span>

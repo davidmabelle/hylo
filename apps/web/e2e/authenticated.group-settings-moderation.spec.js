@@ -35,7 +35,7 @@ test.describe('Batch I: group settings', () => {
         page.getByRole('heading', { name: /Default notification settings/i })
       ).toBeVisible(uiTimeout)
     }
-    await expect(page).toHaveTitle(/Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Cocreators/i, uiTimeout)
   })
 
   test('GET …/settings/privacy loads Privacy & Access tab', async ({ page }) => {
@@ -56,6 +56,6 @@ test.describe('Batch I: moderation (group workspace only)', () => {
     await expect(page.locator('#outer-container')).toBeVisible(uiTimeout)
     await expect(page.getByRole('button', { name: /^Moderation$/i })).toBeVisible(uiTimeout)
     // Helmet briefly uses `context` before `group` hydrates — avoid asserting exact pipe segments
-    await expect(page).toHaveTitle(/Moderation.*Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/Moderation.*Cocreators/i, uiTimeout)
   })
 })

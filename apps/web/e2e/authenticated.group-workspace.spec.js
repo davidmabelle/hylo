@@ -33,7 +33,7 @@ async function expectGroupWorkspaceShell (page, urlPattern) {
   // AuthLayout shell id — `#center-column` is the inner scroller and is not
   // always mounted yet on phone (drawer / bootstrap), so wait on the container.
   await expect(page.locator('#center-column-container')).toBeVisible(uiTimeout)
-  await expect(page).toHaveTitle(/E2E|Hylo/i, uiTimeout)
+  await expect(page).toHaveTitle(/E2E|Cocreators/i, uiTimeout)
 }
 
 test.describe('Batch D: group workspace', () => {
@@ -162,7 +162,7 @@ test.describe('Batch D: group workspace', () => {
     await waitPastRootSessionLoading(page)
     await expect(page).toHaveURL(new RegExp(`/groups/${PUBLIC_GROUP_SLUG}/settings`), navTimeout)
     await expect(page.locator('#center-column-container')).toBeVisible(uiTimeout)
-    await expect(page).toHaveTitle(/E2E|Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/E2E|Cocreators/i, uiTimeout)
   })
 
   test('GET …/stream on private seeded group redirects to all', async ({ page }) => {
@@ -170,7 +170,7 @@ test.describe('Batch D: group workspace', () => {
     await waitPastRootSessionLoading(page)
     await expect(page).toHaveURL(new RegExp(`/groups/${PRIVATE_GROUP_SLUG}/all`), navTimeout)
     await expect(page.locator('#center-column-container')).toBeVisible(uiTimeout)
-    await expect(page).toHaveTitle(/E2E|Hylo/i, uiTimeout)
+    await expect(page).toHaveTitle(/E2E|Cocreators/i, uiTimeout)
   })
 
   test('unknown child path redirects away from bogus segment (group home)', async ({ page }) => {
